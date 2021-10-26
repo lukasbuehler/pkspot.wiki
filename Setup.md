@@ -16,6 +16,8 @@ Make sure you have Node.js, NPM installed.
 
 _to be continued..._
 
+### Clone the GitHub project
+
 ### Firebase tools
 
 ### Keys
