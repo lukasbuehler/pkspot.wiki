@@ -15,3 +15,12 @@ _to be continued..._
 Make sure you have Node.js, NPM installed.
 
 _to be continued..._
+
+### Firebase tools
+
+### Keys
+
+### Frontend (Angular)
+
+_to be continued..._
+
