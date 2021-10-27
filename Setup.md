@@ -12,7 +12,7 @@ _to be continued..._
 
 ### Enable maps in Google Cloud Console
 
-Enable the "Maps JavaScript API" found in the library
+Enable the "Maps JavaScript API" and Geocoding API found in the library
 
 ## Local Setup
 
