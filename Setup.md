@@ -10,6 +10,10 @@ You can also set up one or two Firebase projects yourself, which will be disconn
 
 _to be continued..._
 
+### Enable maps in Google Cloud Console
+
+Enable the "Maps JavaScript API" found in the library
+
 ## Local Setup
 
 Make sure you have Node.js, NPM installed.
