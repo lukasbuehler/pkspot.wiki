@@ -1,6 +1,19 @@
 # Spot
 
-https://github.com/lukasbuehler/pkfrspot/blob/b4076acc1dfadec5324b2c25a02374bccbfe1610/parkour-base-angular/src/scripts/db/Spot.ts#L159-L187
+- name: `string`
+- location: `firestore.GeoPoint`
+- tile_coordinates
+- occupied_z16_tiles
+- isMiniSpot: `boolean`
+- rating: `number`
+- description: `string`
+- media
+- type
+- area
+- bounds
+- time_created
+- time_updated
+
 
 # Post
 
